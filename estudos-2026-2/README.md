@@ -1,19 +1,17 @@
-# Algoritmos Computacionais — 2026.2
+# Algoritmos Computacionais — NP2
 
-Kayo Cézar Machado Lourenço Souza Damasceno  
-Engenharia de Software — UniAteneu — 2º semestre  
-Professor: Paulo Nunes
+**Aluno:** Kayo Cézar Machado Lourenço Souza Damasceno  
+**Curso:** Engenharia de Software — UniAteneu  
+**Professor:** Paulo Nunes
 
-Seleção de 35 exercícios de revisão e portfólio, baseada nas listas das aulas 12 a 14.
+Exercícios em C++ das aulas 12, 13 e 14.
 
-| Aula | Conteúdo | Exercícios |
-| --- | --- | ---: |
-| [12](cpp/aula-12-condicionais) | Condicionais | 10 (01–10) |
-| [13](cpp/aula-13-repeticoes) | Repetições | 10 (11–20) |
-| [14](cpp/aula-14-arrays) | Vetores, buscas e frequências | 15 (01–15) |
+- [Aula 12 — Condicionais](cpp/aula-12-condicionais): 10 exercícios
+- [Aula 13 — Repetições](cpp/aula-13-repeticoes): 10 exercícios
+- [Aula 14 — Vetores](cpp/aula-14-arrays): 15 exercícios
 
-A seleção não corresponde à totalidade das listas: os desafios avançados 16–24 da aula 14 não fazem parte desta versão. Os materiais complementares de Portugol e lógica foram retirados desta pasta para concentrar a revisão nas aulas datadas do período da NP2. O projeto anterior da NP1 permanece na raiz do repositório.
+Total: 35 exercícios.
 
-[Instruções de execução](cpp/README.md).
+[Como executar](cpp/README.md)
 
-Soluções preparadas com apoio de IA para estudo e revisão pelo estudante. A compilação e a execução de cada exercício ainda precisam ser conferidas. Esta organização não comprova entrega anterior ao commit atual.
+Códigos preparados com apoio de IA. Testes de execução pendentes.
