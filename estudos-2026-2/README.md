@@ -4,29 +4,16 @@ Kayo Cézar Machado Lourenço Souza Damasceno
 Engenharia de Software — UniAteneu — 2º semestre  
 Professor: Paulo Nunes
 
-Coleção de estudos e soluções de exercícios para revisão e portfólio, organizada pelos materiais da disciplina. A identificação da matrícula não é publicada por se tratar de um repositório público.
+Seleção de 35 exercícios de revisão e portfólio, baseada nas listas das aulas 12 a 14.
 
-## Materiais datados do período da NP2
+| Aula | Conteúdo | Exercícios |
+| --- | --- | ---: |
+| [12](cpp/aula-12-condicionais) | Condicionais | 10 (01–10) |
+| [13](cpp/aula-13-repeticoes) | Repetições | 10 (11–20) |
+| [14](cpp/aula-14-arrays) | Vetores, buscas e frequências | 15 (01–15) |
 
-| Material | Exercícios | Pasta |
-| --- | ---: | --- |
-| Aula 12 — condicionais (29/10/2026) | 10 | [C++ — aula 12](cpp/aula-12-condicionais) |
-| Aula 13 — repetições (05/11/2026) | 10 | [C++ — aula 13](cpp/aula-13-repeticoes) |
-| Aula 14 — arrays (12/11/2026) | 24 | [C++ — aula 14](cpp/aula-14-arrays) |
+A seleção não corresponde à totalidade das listas: os desafios avançados 16–24 da aula 14 não fazem parte desta versão. Os materiais complementares de Portugol e lógica foram retirados desta pasta para concentrar a revisão nas aulas datadas do período da NP2. O projeto anterior da NP1 permanece na raiz do repositório.
 
-## Revisão complementar
+[Instruções de execução](cpp/README.md).
 
-| Material | Exercícios | Pasta |
-| --- | ---: | --- |
-| Estruturas de seleção e iteração | 20 | [Portugol Studio](portugol) |
-| Caderno complementar de Lógica para Computação | 25 | [Lógica e pseudocódigo](logica) |
-
-As duas listas complementares não informam a etapa NP no próprio documento. Não são apresentadas como entregas específicas da NP2. Ao todo, são 89 exercícios (44 C++, 20 Portugol e 25 de lógica). O tutorial original de lógica não veio com os enunciados; seu gabarito não foi reproduzido.
-
-## Execução
-
-- [C++17: instruções e exemplos](cpp/README.md).
-- [Portugol Studio: instruções e casos de conferência](portugol/README.md).
-- [Lógica: respostas e tabelas-verdade](logica/README.md).
-
-As soluções são material de estudo para conferência e prática. Não representam comprovação de entrega em data anterior. A compilação e execução de cada novo código devem ser conferidas antes de eventual avaliação. As atividades foram preparadas com apoio de IA e devem ser revisadas pelo estudante conforme as orientações da disciplina.
+Soluções preparadas com apoio de IA para estudo e revisão pelo estudante. A compilação e a execução de cada exercício ainda precisam ser conferidas. Esta organização não comprova entrega anterior ao commit atual.
